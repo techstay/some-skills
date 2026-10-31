@@ -1,0 +1,6 @@
+[lint]
+# CLI boundary: TMDB/torrent/subtitle HTTP failures are printed and turn into
+# non-zero exits; poster downloads and cached-glossary loads are best-effort
+# probes that fall back to defaults rather than aborting the command, so
+# broad excepts and silent skips are intentional here.
+ignore = ["BLE001", "S110"]
