@@ -1,0 +1,6 @@
+[lint]
+# Metadata handling is best-effort by design: optional PDF XMP blocks and
+# flaky online enrichment endpoints (Open Library / Hardcover / NLC) are
+# probed and skipped on failure rather than aborting the whole command,
+# so broad excepts and silent skips are intentional here.
+ignore = ["BLE001", "S110", "S112"]
