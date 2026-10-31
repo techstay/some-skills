@@ -1,0 +1,8 @@
+[lint]
+# Provider adapters normalize all backend/HTTP failures into a common
+# error result for the CLI router, so broad excepts are intentional here.
+ignore = ["BLE001"]
+
+[lint.per-file-ignores]
+# uv script entry points use hyphenated filenames (e.g. search-extract.py).
+"scripts/*" = ["N999"]
