@@ -1,0 +1,6 @@
+[lint]
+# Browser-automation boundary: CDP endpoint discovery, clipboard helpers and
+# platform commands probe and skip whatever is unavailable instead of
+# aborting, and publishing steps log and isolate their failures, so broad
+# excepts, silent skips and continue-on-error are intentional here.
+ignore = ["BLE001", "S110", "S112"]
