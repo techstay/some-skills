@@ -1,0 +1,4 @@
+[lint]
+# CLI boundary: API/network failures are logged and the process exits
+# with a clear message, so broad excepts are intentional here.
+ignore = ["BLE001"]
