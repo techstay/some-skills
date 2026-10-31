@@ -1,0 +1,22 @@
+[project]
+name = "activitywatch"
+version = "2.0.0"
+description = "ActivityWatch statistics and category management CLI"
+readme = "SKILL.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aw-client>=0.5.15",
+    "cyclopts>=4.20.0",
+    "loguru>=0.7.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+activitywatch = "scripts.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts"]

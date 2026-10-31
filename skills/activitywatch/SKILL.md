@@ -6,7 +6,7 @@ description: >
   reports. Also reads and writes the ActivityWatch category configuration with
   automatic backup before overwriting.
 license: MIT
-version: "1.0.0"
+version: "2.0.0"
 ---
 
 # ActivityWatch Computer Activity Statistics
@@ -283,7 +283,11 @@ Without `-f`, prints the category list as pretty JSON to stdout. With `-f`, writ
 uv run activitywatch.py c set -f | --file config.json [--no-backup] [--url URL]
 ```
 
-Replace the category configuration from a JSON file. **The previous configuration is backed up by default** to `cache/categories-backup-<timestamp>.json` before the new one is written. Pass `--no-backup` to skip the backup.
+Replace the category configuration from a JSON file. If a previous non-empty
+configuration exists, it is backed up by default to
+`scripts/output/cache/categories-backup-<timestamp>.json` before the new one is
+written (skipped when there is nothing to back up). Pass `--no-backup` to skip
+the backup.
 
 | Option         | Default                 | Description                                            |
 | -------------- | ----------------------- | ------------------------------------------------------ |
@@ -367,7 +371,7 @@ If every event is already matched by existing rules, the output ends with `All a
 | AFK filtering                | Activity reports exclude AFK (away-from-keyboard) periods automatically.                                                                                                 |
 | Timezone                     | Report headers use local timezone; queries are sent to the server in UTC.                                                                                                |
 | `startOfDay` / `startOfWeek` | Day, week, and month boundaries respect the server's `startOfDay` (e.g. `04:00`) and `startOfWeek` (`Monday`/`Sunday`) settings to match the ActivityWatch web UI.       |
-| Category backup              | `category set` backs up the previous config to `cache/categories-backup-<timestamp>.json` before writing. Use `--no-backup` to skip.                                     |
+| Category backup              | `category set` backs up the previous config (when non-empty) to `scripts/output/cache/categories-backup-<timestamp>.json` before writing. Use `--no-backup` to skip.     |
 | Category format              | Reads/writes the `classes` server setting (the canonical format used by `aw-client`). The web UI v0.13+ `category_sets` multi-set feature is not managed by this script. |
 
 ---
@@ -376,7 +380,7 @@ If every event is already matched by existing rules, the output ends with `All a
 
 Managed automatically by `uv` via inline script metadata (no manual install needed):
 
-- Python ≥ 3.12
+- Python ≥ 3.14
 - `aw-client` — official ActivityWatch Python client
 - `cyclopts` — CLI framework
 - `pydantic` — data validation
@@ -395,5 +399,5 @@ uv run activitywatch.py a --daily
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | **Server dependency**   | The script requires `aw-server` to be running locally with at least one `aw-watcher-window` and `aw-watcher-afk` bucket. |
 | **Hostname detection**  | Watcher bucket IDs use `socket.gethostname()` (e.g. `aw-watcher-window_THISPC`), detected automatically.                 |
-| **Errors go to stderr** | Activity reports and `c get` stdout JSON go to stdout; error messages go to stderr for clean piping.                     |
-| **Backup location**     | `cache/categories-backup-<YYYYMMDD-HHMMSS>.json` (atomic write: temp file + rename).                                     |
+| **Errors go to stderr** | Activity reports and `c get` stdout JSON go to stdout; error messages go to stderr. Failing commands exit non-zero.      |
+| **Backup location**     | `scripts/output/cache/categories-backup-<YYYYMMDD-HHMMSS>.json` (atomic write: temp file + rename).                      |
