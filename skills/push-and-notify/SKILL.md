@@ -7,7 +7,7 @@ description: >
   Each subcommand takes a title and content; services without native title
   support merge them internally.
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 ---
 
 # Push and Notify
@@ -80,7 +80,7 @@ Each subcommand is independent — set only the environment variables for the se
 
 ## Output Format
 
-Each subcommand prints YAML-like status text to stdout; `loguru` writes errors to stderr. Determine success by reading the `status` field (`success` or `failed`).
+Each subcommand prints YAML-like status text to stdout; `loguru` writes errors to stderr. Determine success by reading the `status` field (`success` or `failed`). The process exit code is `0` on success and `1` on failure, so shell scripts can rely on `$?` too.
 
 Success (Telegram also returns `message_id`):
 
