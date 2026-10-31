@@ -1,0 +1,6 @@
+[lint]
+# Pipeline boundary: CDP cookie export and websocket cleanup are best-effort
+# around the always-on Chrome instance and fall back to cached cookie files,
+# and transcriber backends report failures to the dispatcher, so broad
+# excepts and silent skips are intentional here.
+ignore = ["BLE001", "S110"]

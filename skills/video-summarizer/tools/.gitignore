@@ -1,0 +1,2 @@
+# OCR engine checkout + its venv are built on first use (~3 GB); never commit them.
+vse/
