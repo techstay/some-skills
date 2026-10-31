@@ -1,0 +1,5 @@
+[lint]
+# Graph API boundary: HTTP/MSAL failures are caught and surfaced as
+# structured errors; cross-list task probing skips lists that error,
+# so broad excepts and continue-on-error are intentional here.
+ignore = ["BLE001", "S112"]
