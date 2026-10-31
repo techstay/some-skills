@@ -1,0 +1,5 @@
+[lint]
+# CLI boundary: Volcano ASR submit/query failures are logged and either exit
+# the process or retry on the next polling iteration, so broad excepts are
+# intentional here.
+ignore = ["BLE001"]
