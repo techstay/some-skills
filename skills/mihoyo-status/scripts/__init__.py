@@ -1,0 +1,1 @@
+"""mihoyo-status skill package."""

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>geetest-solve</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; text-align: center; padding-top: 40px; }
+    .tip { color: #666; margin-bottom: 16px; }
+    .status { color: #999; font-size: 13px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <p class="tip">请在弹出的验证窗口中完成人机验证（滑动/点选）</p>
+  <div id="captcha"></div>
+  <p class="status" id="status">验证码加载中...</p>
+  <script src="https://static.geetest.com/static/js/gt.0.4.9.js"
+          onerror="document.title='geetest-error:script-load'; document.getElementById('status').textContent='gt.js 加载失败（网络问题？）'"></script>
+  <script>
+    function getParam(name) {
+      return new URLSearchParams(window.location.search).get(name) || "";
+    }
+    var gt = getParam("gt");
+    var challenge = getParam("challenge");
+    document.title = "geetest-loading";
+
+    function setStatus(text) {
+      document.getElementById("status").textContent = text;
+    }
+
+    if (typeof initGeetest !== "function") {
+      document.title = "geetest-error:no-sdk";
+      setStatus("gt.js 未加载成功");
+    } else {
+      try {
+        initGeetest({
+          gt: gt,
+          challenge: challenge,
+          offline: false,
+          new_captcha: true,
+          product: "embed",
+          width: "320px",
+          lang: "zh-cn"
+        }, function (captchaObj) {
+          window.captchaObj = captchaObj;
+          // Render the widget inline so it is always visible (popup mode can be
+          // silently suppressed when verify() is called without a user gesture).
+          captchaObj.appendTo("#captcha");
+          captchaObj.onReady(function () {
+            setStatus("验证已就绪，请点击下方按钮完成验证");
+            document.title = "geetest-ready";
+            try {
+              captchaObj.verify();
+            } catch (e) {}
+          });
+          captchaObj.onSuccess(function () {
+            var r = captchaObj.getValidate();
+            // Publish the result via the title so CDP polling can capture it.
+            document.title = "geetest-result:" + JSON.stringify(r);
+            setStatus("验证成功，正在提交...");
+          });
+          captchaObj.onError(function (e) {
+            document.title = "geetest-error:" + (e && e.code ? e.code : "init");
+            setStatus("验证失败（错误码 " + (e && e.code) + "），请刷新页面重试");
+          });
+        });
+      } catch (err) {
+        document.title = "geetest-error:exception";
+        setStatus("初始化异常: " + err);
+      }
+    }
+  </script>
+</body>
+</html>

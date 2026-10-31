@@ -1,0 +1,7 @@
+[lint]
+# CLI boundary: miHoYo API / WebSocket failures are logged and surfaced as
+# structured errors. Cookie/device discovery probes the Windows registry,
+# config files and the CDP browser state with candidate fallbacks, and each
+# check-in step is isolated so one failing game never blocks the others, so
+# broad excepts, silent skips and continue-on-error are intentional here.
+ignore = ["BLE001", "S110", "S112"]
