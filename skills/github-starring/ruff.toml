@@ -1,0 +1,5 @@
+[lint]
+# API/CLI boundary fault isolation: GitHub REST/GraphQL and gh CLI
+# failures are reported to the caller or logged and handled, so broad
+# excepts are intentional here.
+ignore = ["BLE001"]
