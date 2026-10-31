@@ -1,0 +1,469 @@
+{
+  "categories": [
+    {
+      "category": "HN Popular Blogs",
+      "sources": [
+        {
+          "display_name": "simonwillison.net",
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/atom/everything/"
+        },
+        {
+          "display_name": "jeffgeerling.com",
+          "name": "jeffgeerling.com",
+          "url": "https://www.jeffgeerling.com/blog.xml"
+        },
+        {
+          "display_name": "seangoedecke.com",
+          "name": "seangoedecke.com",
+          "url": "https://www.seangoedecke.com/rss.xml"
+        },
+        {
+          "display_name": "krebsonsecurity.com",
+          "name": "krebsonsecurity.com",
+          "url": "https://krebsonsecurity.com/feed/"
+        },
+        {
+          "display_name": "daringfireball.net",
+          "name": "daringfireball.net",
+          "url": "https://daringfireball.net/feeds/main"
+        },
+        {
+          "display_name": "ericmigi.com",
+          "name": "ericmigi.com",
+          "url": "https://ericmigi.com/rss.xml"
+        },
+        {
+          "display_name": "antirez.com",
+          "name": "antirez.com",
+          "url": "http://antirez.com/rss"
+        },
+        {
+          "display_name": "idiallo.com",
+          "name": "idiallo.com",
+          "url": "https://idiallo.com/feed.rss"
+        },
+        {
+          "display_name": "maurycyz.com",
+          "name": "maurycyz.com",
+          "url": "https://maurycyz.com/index.xml"
+        },
+        {
+          "display_name": "pluralistic.net",
+          "name": "pluralistic.net",
+          "url": "https://pluralistic.net/feed/"
+        },
+        {
+          "display_name": "shkspr.mobi",
+          "name": "shkspr.mobi",
+          "url": "https://shkspr.mobi/blog/feed/"
+        },
+        {
+          "display_name": "lcamtuf.substack.com",
+          "name": "lcamtuf.substack.com",
+          "url": "https://lcamtuf.substack.com/feed"
+        },
+        {
+          "display_name": "mitchellh.com",
+          "name": "mitchellh.com",
+          "url": "https://mitchellh.com/feed.xml"
+        },
+        {
+          "display_name": "dynomight.net",
+          "name": "dynomight.net",
+          "url": "https://dynomight.net/feed.xml"
+        },
+        {
+          "display_name": "utcc.utoronto.ca/~cks",
+          "name": "utcc.utoronto.ca/~cks",
+          "url": "https://utcc.utoronto.ca/~cks/space/blog/?atom"
+        },
+        {
+          "display_name": "xeiaso.net",
+          "name": "xeiaso.net",
+          "url": "https://xeiaso.net/blog.rss"
+        },
+        {
+          "display_name": "devblogs.microsoft.com/oldnewthing",
+          "name": "devblogs.microsoft.com/oldnewthing",
+          "url": "https://devblogs.microsoft.com/oldnewthing/feed"
+        },
+        {
+          "display_name": "righto.com",
+          "name": "righto.com",
+          "url": "https://www.righto.com/feeds/posts/default"
+        },
+        {
+          "display_name": "lucumr.pocoo.org",
+          "name": "lucumr.pocoo.org",
+          "url": "https://lucumr.pocoo.org/feed.atom"
+        },
+        {
+          "display_name": "skyfall.dev",
+          "name": "skyfall.dev",
+          "url": "https://skyfall.dev/rss.xml"
+        },
+        {
+          "display_name": "garymarcus.substack.com",
+          "name": "garymarcus.substack.com",
+          "url": "https://garymarcus.substack.com/feed"
+        },
+        {
+          "display_name": "rachelbythebay.com",
+          "name": "rachelbythebay.com",
+          "url": "https://rachelbythebay.com/w/atom.xml"
+        },
+        {
+          "display_name": "overreacted.io",
+          "name": "overreacted.io",
+          "url": "https://overreacted.io/rss.xml"
+        },
+        {
+          "display_name": "timsh.org",
+          "name": "timsh.org",
+          "url": "https://timsh.org/rss/"
+        },
+        {
+          "display_name": "johndcook.com",
+          "name": "johndcook.com",
+          "url": "https://www.johndcook.com/blog/feed/"
+        },
+        {
+          "display_name": "gilesthomas.com",
+          "name": "gilesthomas.com",
+          "url": "https://gilesthomas.com/feed/rss.xml"
+        },
+        {
+          "display_name": "matklad.github.io",
+          "name": "matklad.github.io",
+          "url": "https://matklad.github.io/feed.xml"
+        },
+        {
+          "display_name": "derekthompson.org",
+          "name": "derekthompson.org",
+          "url": "https://www.theatlantic.com/feed/author/derek-thompson/"
+        },
+        {
+          "display_name": "evanhahn.com",
+          "name": "evanhahn.com",
+          "url": "https://evanhahn.com/feed.xml"
+        },
+        {
+          "display_name": "terriblesoftware.org",
+          "name": "terriblesoftware.org",
+          "url": "https://terriblesoftware.org/feed/"
+        },
+        {
+          "display_name": "rakhim.exotext.com",
+          "name": "rakhim.exotext.com",
+          "url": "https://rakhim.exotext.com/rss.xml"
+        },
+        {
+          "display_name": "joanwestenberg.com",
+          "name": "joanwestenberg.com",
+          "url": "https://joanwestenberg.com/rss"
+        },
+        {
+          "display_name": "xania.org",
+          "name": "xania.org",
+          "url": "https://xania.org/feed"
+        },
+        {
+          "display_name": "micahflee.com",
+          "name": "micahflee.com",
+          "url": "https://micahflee.com/feed/"
+        },
+        {
+          "display_name": "nesbitt.io",
+          "name": "nesbitt.io",
+          "url": "https://nesbitt.io/feed.xml"
+        },
+        {
+          "display_name": "construction-physics.com",
+          "name": "construction-physics.com",
+          "url": "https://www.construction-physics.com/feed"
+        },
+        {
+          "display_name": "tedium.co",
+          "name": "tedium.co",
+          "url": "https://feed.tedium.co/"
+        },
+        {
+          "display_name": "susam.net",
+          "name": "susam.net",
+          "url": "https://susam.net/feed.xml"
+        },
+        {
+          "display_name": "entropicthoughts.com",
+          "name": "entropicthoughts.com",
+          "url": "https://entropicthoughts.com/feed.xml"
+        },
+        {
+          "display_name": "buttondown.com/hillelwayne",
+          "name": "buttondown.com/hillelwayne",
+          "url": "https://buttondown.com/hillelwayne/rss"
+        },
+        {
+          "display_name": "dwarkesh.com",
+          "name": "dwarkesh.com",
+          "url": "https://www.dwarkeshpatel.com/feed"
+        },
+        {
+          "display_name": "borretti.me",
+          "name": "borretti.me",
+          "url": "https://borretti.me/feed.xml"
+        },
+        {
+          "display_name": "wheresyoured.at",
+          "name": "wheresyoured.at",
+          "url": "https://www.wheresyoured.at/rss/"
+        },
+        {
+          "display_name": "jayd.ml",
+          "name": "jayd.ml",
+          "url": "https://jayd.ml/feed.xml"
+        },
+        {
+          "display_name": "minimaxir.com",
+          "name": "minimaxir.com",
+          "url": "https://minimaxir.com/index.xml"
+        },
+        {
+          "display_name": "geohot.github.io",
+          "name": "geohot.github.io",
+          "url": "https://geohot.github.io/blog/feed.xml"
+        },
+        {
+          "display_name": "paulgraham.com",
+          "name": "paulgraham.com",
+          "url": "http://www.aaronsw.com/2002/feeds/pgessays.rss"
+        },
+        {
+          "display_name": "filfre.net",
+          "name": "filfre.net",
+          "url": "https://www.filfre.net/feed/"
+        },
+        {
+          "display_name": "blog.jim-nielsen.com",
+          "name": "blog.jim-nielsen.com",
+          "url": "https://blog.jim-nielsen.com/feed.xml"
+        },
+        {
+          "display_name": "dfarq.homeip.net",
+          "name": "dfarq.homeip.net",
+          "url": "https://dfarq.homeip.net/feed/"
+        },
+        {
+          "display_name": "jyn.dev",
+          "name": "jyn.dev",
+          "url": "https://jyn.dev/atom.xml"
+        },
+        {
+          "display_name": "geoffreylitt.com",
+          "name": "geoffreylitt.com",
+          "url": "https://www.geoffreylitt.com/feed.xml"
+        },
+        {
+          "display_name": "downtowndougbrown.com",
+          "name": "downtowndougbrown.com",
+          "url": "https://www.downtowndougbrown.com/feed/"
+        },
+        {
+          "display_name": "brutecat.com",
+          "name": "brutecat.com",
+          "url": "https://brutecat.com/rss.xml"
+        },
+        {
+          "display_name": "eli.thegreenplace.net",
+          "name": "eli.thegreenplace.net",
+          "url": "https://eli.thegreenplace.net/feeds/all.atom.xml"
+        },
+        {
+          "display_name": "abortretry.fail",
+          "name": "abortretry.fail",
+          "url": "https://www.abortretry.fail/feed"
+        },
+        {
+          "display_name": "fabiensanglard.net",
+          "name": "fabiensanglard.net",
+          "url": "https://fabiensanglard.net/rss.xml"
+        },
+        {
+          "display_name": "oldvcr.blogspot.com",
+          "name": "oldvcr.blogspot.com",
+          "url": "https://oldvcr.blogspot.com/feeds/posts/default"
+        },
+        {
+          "display_name": "bogdanthegeek.github.io",
+          "name": "bogdanthegeek.github.io",
+          "url": "https://bogdanthegeek.github.io/blog/index.xml"
+        },
+        {
+          "display_name": "hugotunius.se",
+          "name": "hugotunius.se",
+          "url": "https://hugotunius.se/feed.xml"
+        },
+        {
+          "display_name": "gwern.net",
+          "name": "gwern.net",
+          "url": "https://gwern.substack.com/feed"
+        },
+        {
+          "display_name": "berthub.eu",
+          "name": "berthub.eu",
+          "url": "https://berthub.eu/articles/index.xml"
+        },
+        {
+          "display_name": "chadnauseam.com",
+          "name": "chadnauseam.com",
+          "url": "https://chadnauseam.com/rss.xml"
+        },
+        {
+          "display_name": "simone.org",
+          "name": "simone.org",
+          "url": "https://simone.org/feed/"
+        },
+        {
+          "display_name": "it-notes.dragas.net",
+          "name": "it-notes.dragas.net",
+          "url": "https://it-notes.dragas.net/feed/"
+        },
+        {
+          "display_name": "beej.us",
+          "name": "beej.us",
+          "url": "https://beej.us/blog/rss.xml"
+        },
+        {
+          "display_name": "hey.paris",
+          "name": "hey.paris",
+          "url": "https://hey.paris/index.xml"
+        },
+        {
+          "display_name": "danielwirtz.com",
+          "name": "danielwirtz.com",
+          "url": "https://danielwirtz.com/rss.xml"
+        },
+        {
+          "display_name": "matduggan.com",
+          "name": "matduggan.com",
+          "url": "https://matduggan.com/rss/"
+        },
+        {
+          "display_name": "refactoringenglish.com",
+          "name": "refactoringenglish.com",
+          "url": "https://refactoringenglish.com/index.xml"
+        },
+        {
+          "display_name": "worksonmymachine.substack.com",
+          "name": "worksonmymachine.substack.com",
+          "url": "https://worksonmymachine.substack.com/feed"
+        },
+        {
+          "display_name": "philiplaine.com",
+          "name": "philiplaine.com",
+          "url": "https://philiplaine.com/index.xml"
+        },
+        {
+          "display_name": "steveblank.com",
+          "name": "steveblank.com",
+          "url": "https://steveblank.com/feed/"
+        },
+        {
+          "display_name": "bernsteinbear.com",
+          "name": "bernsteinbear.com",
+          "url": "https://bernsteinbear.com/feed.xml"
+        },
+        {
+          "display_name": "danieldelaney.net",
+          "name": "danieldelaney.net",
+          "url": "https://danieldelaney.net/feed"
+        },
+        {
+          "display_name": "troyhunt.com",
+          "name": "troyhunt.com",
+          "url": "https://www.troyhunt.com/rss/"
+        },
+        {
+          "display_name": "herman.bearblog.dev",
+          "name": "herman.bearblog.dev",
+          "url": "https://herman.bearblog.dev/feed/"
+        },
+        {
+          "display_name": "tomrenner.com",
+          "name": "tomrenner.com",
+          "url": "https://tomrenner.com/index.xml"
+        },
+        {
+          "display_name": "blog.pixelmelt.dev",
+          "name": "blog.pixelmelt.dev",
+          "url": "https://blog.pixelmelt.dev/rss/"
+        },
+        {
+          "display_name": "martinalderson.com",
+          "name": "martinalderson.com",
+          "url": "https://martinalderson.com/feed.xml"
+        },
+        {
+          "display_name": "danielchasehooper.com",
+          "name": "danielchasehooper.com",
+          "url": "https://danielchasehooper.com/feed.xml"
+        },
+        {
+          "display_name": "chiark.greenend.org.uk/~sgtatham",
+          "name": "chiark.greenend.org.uk/~sgtatham",
+          "url": "https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/feed.xml"
+        },
+        {
+          "display_name": "grantslatton.com",
+          "name": "grantslatton.com",
+          "url": "https://grantslatton.com/rss.xml"
+        },
+        {
+          "display_name": "experimental-history.com",
+          "name": "experimental-history.com",
+          "url": "https://www.experimental-history.com/feed"
+        },
+        {
+          "display_name": "anildash.com",
+          "name": "anildash.com",
+          "url": "https://anildash.com/feed.xml"
+        },
+        {
+          "display_name": "aresluna.org",
+          "name": "aresluna.org",
+          "url": "https://aresluna.org/main.rss"
+        },
+        {
+          "display_name": "michael.stapelberg.ch",
+          "name": "michael.stapelberg.ch",
+          "url": "https://michael.stapelberg.ch/feed.xml"
+        },
+        {
+          "display_name": "miguelgrinberg.com",
+          "name": "miguelgrinberg.com",
+          "url": "https://blog.miguelgrinberg.com/feed"
+        },
+        {
+          "display_name": "keygen.sh",
+          "name": "keygen.sh",
+          "url": "https://keygen.sh/blog/feed.xml"
+        },
+        {
+          "display_name": "mjg59.dreamwidth.org",
+          "name": "mjg59.dreamwidth.org",
+          "url": "https://mjg59.dreamwidth.org/data/rss"
+        },
+        {
+          "display_name": "computer.rip",
+          "name": "computer.rip",
+          "url": "https://computer.rip/rss.xml"
+        },
+        {
+          "display_name": "tedunangst.com",
+          "name": "tedunangst.com",
+          "url": "https://www.tedunangst.com/flak/rss"
+        }
+      ]
+    }
+  ]
+}

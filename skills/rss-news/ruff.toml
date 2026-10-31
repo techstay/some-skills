@@ -1,0 +1,8 @@
+[lint]
+# Fault isolation by design: any feed/parse/cache failure is logged and
+# skipped rather than propagated, so broad excepts are intentional here.
+ignore = ["BLE001"]
+
+[lint.per-file-ignores]
+# uv script entry points use hyphenated filenames (e.g. rss-fetch.py).
+"scripts/*" = ["N999"]

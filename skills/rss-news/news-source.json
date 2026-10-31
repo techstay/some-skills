@@ -74,7 +74,7 @@
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
         },
         {
-          "display_name": "NHK World",
+          "display_name": "NHK World (English)",
           "name": "NHK World-Japan",
           "url": "https://www.nhk.or.jp/rss/news/cat6.xml"
         },
@@ -507,11 +507,6 @@
           "display_name": "National Science Foundation",
           "name": "National Science Foundation",
           "url": "https://www.nsf.gov/rss/rss_www_news.xml"
-        },
-        {
-          "display_name": "arXiv (Computer Science)",
-          "name": "arXiv",
-          "url": "https://rss.arxiv.org/rss/cs"
         },
         {
           "display_name": "Nature (Current Issue)",
