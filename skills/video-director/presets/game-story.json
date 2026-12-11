@@ -1,0 +1,24 @@
+{
+  "name": "game-story",
+  "label": "Story Commentary (Default)",
+  "description": "Clean white body with bold dark outline; amber-gold emphasis and crimson-enlarged peak words.",
+  "base_font": "MiSans",
+  "accent_font": "抖音美好体",
+  "base_weight": 700,
+  "base_size_px": 56,
+  "emph_scale": 1.1,
+  "hype_scale": 1.24,
+  "colors": {
+    "base": "#FFFFFF",
+    "emphasis": "#FFD54F",
+    "hype": "#FF5252",
+    "stroke": "#111827"
+  },
+  "stroke_px": 13,
+  "shadow": "0 6px 18px rgba(0, 0, 0, 0.80)",
+  "hype_glow": "0 0 26px rgba(255, 82, 82, 0.60), 0 6px 18px rgba(0, 0, 0, 0.90)",
+  "sticker_box_for_hype": false,
+  "bottom_margin_px": 76,
+  "max_width_pct": 88,
+  "pop_in_hype": true
+}

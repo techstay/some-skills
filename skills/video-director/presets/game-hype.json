@@ -1,0 +1,24 @@
+{
+  "name": "game-hype",
+  "label": "High-Energy Combat / Clutch",
+  "description": "Punchy Douyin Sans body with Smiley Sans oblique hype callouts, fiery orange glow, and stronger scale pop.",
+  "base_font": "抖音美好体",
+  "accent_font": "得意黑",
+  "base_weight": 700,
+  "base_size_px": 58,
+  "emph_scale": 1.14,
+  "hype_scale": 1.32,
+  "colors": {
+    "base": "#F8FAFC",
+    "emphasis": "#38BDF8",
+    "hype": "#FF6B00",
+    "stroke": "#090D16"
+  },
+  "stroke_px": 15,
+  "shadow": "0 8px 22px rgba(0, 0, 0, 0.88)",
+  "hype_glow": "0 0 34px rgba(255, 107, 0, 0.78), 0 8px 22px rgba(0, 0, 0, 0.92)",
+  "sticker_box_for_hype": false,
+  "bottom_margin_px": 76,
+  "max_width_pct": 88,
+  "pop_in_hype": true
+}

@@ -1,0 +1,24 @@
+{
+  "name": "game-minimal",
+  "label": "Cinematic / Immersive Story",
+  "description": "Refined Noto Serif SC subtitle with subtle gold and ice-blue highlights that stay out of the artwork's way.",
+  "base_font": "Noto Serif SC",
+  "accent_font": "Noto Serif SC Black",
+  "base_weight": 600,
+  "base_size_px": 52,
+  "emph_scale": 1.05,
+  "hype_scale": 1.14,
+  "colors": {
+    "base": "#F1F5F9",
+    "emphasis": "#FCD34D",
+    "hype": "#7DD3FC",
+    "stroke": "#0F172A"
+  },
+  "stroke_px": 9,
+  "shadow": "0 4px 18px rgba(0, 0, 0, 0.85)",
+  "hype_glow": "0 0 22px rgba(125, 211, 252, 0.45), 0 4px 18px rgba(0, 0, 0, 0.88)",
+  "sticker_box_for_hype": false,
+  "bottom_margin_px": 72,
+  "max_width_pct": 86,
+  "pop_in_hype": false
+}

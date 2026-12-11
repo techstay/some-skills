@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "video-director"
+version = "0.1.0"
+description = "Agentic video editing CLI for Premiere Pro: game story segmentation with colored markers, plugin-free .prproj voice extraction, and preset-based highlighted subtitle rendering."
+readme = "SKILL.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.0",
+    "playwright>=1.50.0",
+    "pydantic>=2.10.0",
+]
+
+[project.scripts]
+video-director = "video_director.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.9.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/video_director"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

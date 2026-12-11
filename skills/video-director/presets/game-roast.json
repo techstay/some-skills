@@ -1,0 +1,24 @@
+{
+  "name": "game-roast",
+  "label": "Comedy / Roast Variety",
+  "description": "Playful variety-show typography with mint-green emphasis and tilted yellow sticker badge for punchlines.",
+  "base_font": "抖音美好体",
+  "accent_font": "抖音美好体",
+  "base_weight": 700,
+  "base_size_px": 56,
+  "emph_scale": 1.1,
+  "hype_scale": 1.22,
+  "colors": {
+    "base": "#FFFFFF",
+    "emphasis": "#4ADE80",
+    "hype": "#FDE047",
+    "stroke": "#18181B"
+  },
+  "stroke_px": 13,
+  "shadow": "0 6px 16px rgba(0, 0, 0, 0.74)",
+  "hype_glow": "0 6px 18px rgba(0, 0, 0, 0.55)",
+  "sticker_box_for_hype": true,
+  "bottom_margin_px": 76,
+  "max_width_pct": 88,
+  "pop_in_hype": true
+}
